@@ -1,0 +1,2 @@
+Input = 5, Factorial = 120
+Input = 4, Factorial = 24
